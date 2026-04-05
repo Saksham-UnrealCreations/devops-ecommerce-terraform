@@ -1,0 +1,20 @@
+# Terraform state
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Terraform variable files (optional if sensitive)
+*.auto.tfvars
+terraform.tfvars
+
+# Crash logs
+crash.log
+
+# Plans
+*.tfplan
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
